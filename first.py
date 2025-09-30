@@ -1,0 +1,7 @@
+a =int(input("enter the 1st value:"))
+b =int(input("enter the 2nd value:"))
+print("sum is=",a+b)
+print("diff is=",a-b) 
+print("product is=",a*b) 
+print("div=",a/b)
+print("modulus=",a%b)
