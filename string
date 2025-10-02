@@ -1,0 +1,13 @@
+s="123456"
+
+print(s.center(10,"d"))
+print(s.endswith("n"))
+print(s.find("d"))
+print(s.index("d"))
+
+print(s.isalnum())
+print(s.isalpha())
+print(s.digit())
+print(s.decimal())
+print(s.islower())
+print(s.isupper())
