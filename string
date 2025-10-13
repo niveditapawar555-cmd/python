@@ -1,13 +1,13 @@
-s="123456"
+s="nivedita"
 
-print(s.center(10,"d"))
-print(s.endswith("n"))
+print(s.center(20,"#"))
+print(s.endswith("a"))
 print(s.find("d"))
 print(s.index("d"))
 
 print(s.isalnum())
 print(s.isalpha())
-print(s.digit())
-print(s.decimal())
+print(s.isdigit())
+print(s.isdecimal())
 print(s.islower())
 print(s.isupper())
